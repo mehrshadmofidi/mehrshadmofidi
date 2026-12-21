@@ -33,10 +33,15 @@ My interests focus on bridging academic research and practical engineering throu
 
 ## Selected Projects
 
+
+## Selected Projects
+
 | Project | Focus |
 | --- | --- |
 | [Fractus Patent Analysis](https://github.com/mehrshadmofidi/FractusPatentAnalysis) | AI-assisted patent analysis, LLMs and RAG |
+| [Animal Accident Severity Analysis](https://github.com/mehrshadmofidi/animal-accident-severity-prediction) | Big Data, fuzzy record linkage, machine learning and multiclass classification |
 | [FireNet AI Prototype](https://github.com/mehrshadmofidi/firenet-ai-prototype) | Intelligent systems and Streamlit prototyping |
+
 
 ## Current Focus
 
